@@ -4457,9 +4457,9 @@ function lib:OnEvent(event, ...)
   end
 end
 
-function lib:LEARNED_SPELL_IN_TAB()
-  self:scheduleInit()
-end
+-- function lib:LEARNED_SPELL_IN_TAB()
+--   self:scheduleInit()
+-- end
 
 function lib:CHARACTER_POINTS_CHANGED()
   self:scheduleInit()
@@ -4946,7 +4946,7 @@ function lib:activate()
     local frame = CreateFrame("Frame")
     self.frame = frame
 
-    frame:RegisterEvent("LEARNED_SPELL_IN_TAB")
+    -- frame:RegisterEvent("LEARNED_SPELL_IN_TAB")
     frame:RegisterEvent("CHARACTER_POINTS_CHANGED")
     frame:RegisterEvent("SPELLS_CHANGED")
 
